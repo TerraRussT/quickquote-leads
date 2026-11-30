@@ -1,0 +1,264 @@
+{
+"version": 3,
+"w": 1600,
+"h": 1195,
+"light_albedo": 0.8,
+"dark_albedo": 0.06,
+"fabric_albedo": 0.22,
+"times": {
+"day": 13.0,
+"dusk": 20.25
+},
+"sizes": {
+"medium": [
+14,
+13
+]
+},
+"views": [
+"front",
+"corner",
+"eye",
+"under",
+"above"
+],
+"items": {
+"traditional-attached-medium-front-l0": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-front-l50": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-front-l100": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-corner-l0": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-corner-l50": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-corner-l100": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-eye-l0": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-eye-l50": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-eye-l100": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-under-l0": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-under-l50": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-under-l100": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-above-l0": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-above-l50": [
+"day",
+"dusk"
+],
+"traditional-attached-medium-above-l100": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-front-l0": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-front-l50": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-front-l100": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-corner-l0": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-corner-l50": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-corner-l100": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-eye-l0": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-eye-l50": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-eye-l100": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-under-l0": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-under-l50": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-under-l100": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-above-l0": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-above-l50": [
+"day",
+"dusk"
+],
+"traditional-freestanding-medium-above-l100": [
+"day",
+"dusk"
+]
+},
+"options": {
+"traditional-attached-medium-front": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-attached-medium-corner": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-attached-medium-eye": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-attached-medium-under": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-attached-medium-above": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-freestanding-medium-front": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-screen-back",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-freestanding-medium-corner": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-screen-back",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-freestanding-medium-eye": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-screen-back",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-freestanding-medium-under": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-screen-back",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+],
+"traditional-freestanding-medium-above": [
+"add-strip",
+"add-down",
+"add-heaters",
+"layer-screen-front",
+"layer-screen-left",
+"layer-screen-right",
+"layer-screen-back",
+"layer-fan",
+"layer-heaters",
+"layer-heaters-dusk"
+]
+}
+}
