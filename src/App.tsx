@@ -24,7 +24,7 @@ import { EDITION } from "@/edition"
 import * as React from "react"
 
 // the Equinox visualizer (and its 3D engine) only loads when it's opened
-const EquinoxPage = React.lazy(() => import("@/pages/equinox-page"))
+const EquinoxPage = React.lazy(() => import("@/pages/designer-page"))
 
 /**
  * Routes

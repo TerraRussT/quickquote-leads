@@ -2,7 +2,7 @@ import * as React from "react"
 import { Blinds, Box, CloudRain, Smartphone, Eye, Lightbulb, Loader2, Moon, RotateCcw, Sun, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { RadioGroup } from "radix-ui"
-import type { CameraPreset, EquinoxViewer } from "@/equinox/scene/viewer"
+import type { CameraPreset, RoofViewer } from "@/equinox/scene/viewer"
 export type { CameraPreset }
 import { colour, describe, FABRICS, FURNITURE, type EqDesign } from "@/equinox/catalogue"
 import { coverage, loadManifest, PhotoCompositor, type PhotoManifest } from "@/equinox/photo"
@@ -56,7 +56,7 @@ export function EqViewport({
 }) {
   const photoCanvas = React.useRef<HTMLCanvasElement>(null)
   const canvas3d = React.useRef<HTMLCanvasElement>(null)
-  const viewer = React.useRef<EquinoxViewer | null>(null)
+  const viewer = React.useRef<RoofViewer | null>(null)
   const photo = React.useRef<PhotoCompositor | null>(null)
   const [manifest, setManifest] = React.useState<PhotoManifest | null | undefined>(undefined)
   const [mode, setMode] = React.useState<Mode>("photo")
@@ -192,10 +192,10 @@ export function EqViewport({
   React.useEffect(() => {
     if (!wants3d || viewer.current) return
     let gone = false
-    import("@/equinox/scene/viewer").then(({ EquinoxViewer }) => {
+    import("@/equinox/scene/viewer").then(({ RoofViewer }) => {
       if (gone || !canvas3d.current) return
       setProgress(0.45)
-      const v = new EquinoxViewer(canvas3d.current, { quality: /iPad|iPhone|Android/.test(navigator.userAgent) ? "balanced" : "high", lite })
+      const v = new RoofViewer(canvas3d.current, { quality: /iPad|iPhone|Android/.test(navigator.userAgent) ? "balanced" : "high", lite })
       v.onReady = () => setReady3d(true)
       v.onProgress = (k) => setProgress(0.45 + 0.55 * k)
       viewer.current = v

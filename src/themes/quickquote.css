@@ -1,0 +1,31 @@
+@import "@fontsource-variable/red-hat-display";
+
+/* =====================================================================
+   QUICKQUOTE THEME (QuickQuote Leads by RPS Software)
+   From the brand identity (19 Nov 2026), the app team's light scheme:
+   navy text, sidebar-blue header, sage for the action and the selection,
+   Red Hat Display. The --eq-* names are kept so the screens need no change:
+   --eq-charcoal is the header and panels, --eq-orange the accent.
+   ===================================================================== */
+.theme-quickquote {
+  --brand: #1f3566;
+  --brand-foreground: #ffffff;
+  --brand-accent: #56725f;
+  --brand-accent-foreground: #ffffff;
+  --brand-soft: #e6ede8;
+  --primary: #56725f;
+  --primary-foreground: #ffffff;
+  --ring: #56725f;
+  --background: #eef2f7;
+  --foreground: #011d46;
+  --card: #f5f9ff;
+  --muted: #e4eaf2;
+  --muted-foreground: #435470;
+  --border: #d8dee6;
+  --eq-charcoal: #1f3566;
+  --eq-orange: #56725f;
+  --eq-panel: #112042;
+  --eq-ink: #011d46;
+  --look-font-sans: "Red Hat Display Variable", ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--look-font-sans);
+}

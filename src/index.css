@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "@fontsource-variable/geist";
-@import "@fontsource-variable/red-hat-display";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -173,57 +172,4 @@
   50% { outline: 8px solid rgba(248, 155, 55, 0); outline-offset: 4px }
 }
 
-/* =====================================================================
-   EQUINOX THEME (Four Seasons' louvered roof brand)
-   Same token names; applied by wrapping a screen in .theme-equinox.
-   Charcoal and white like equinoxroof.com, one orange accent for the
-   main action and the current selection.
-   ===================================================================== */
-.theme-equinox {
-  --brand: #2f3134;
-  --brand-foreground: #ffffff;
-  --brand-accent: #e8731f;
-  --brand-accent-foreground: #ffffff;
-  --brand-soft: #fbeee4;
-  --primary: #e8731f;
-  --primary-foreground: #ffffff;
-  --ring: #e8731f;
-  --background: #f6f6f4;
-  --foreground: #1f2124;
-  --muted-foreground: #5d6168;
-  --border: #e2e2de;
-  --eq-charcoal: #2f3134;
-  --eq-orange: #e8731f;
-  --eq-panel: #1f2124;
-  --eq-ink: #1f2124;
-}
 
-/* =====================================================================
-   QUICKQUOTE THEME (QuickQuote Leads by RPS Software)
-   From the brand identity (19 Nov 2026), the app team's light scheme:
-   navy text, sidebar-blue header, sage for the action and the selection,
-   Red Hat Display. The --eq-* names are kept so the screens need no change:
-   --eq-charcoal is the header and panels, --eq-orange the accent.
-   ===================================================================== */
-.theme-quickquote {
-  --brand: #1f3566;
-  --brand-foreground: #ffffff;
-  --brand-accent: #56725f;
-  --brand-accent-foreground: #ffffff;
-  --brand-soft: #e6ede8;
-  --primary: #56725f;
-  --primary-foreground: #ffffff;
-  --ring: #56725f;
-  --background: #eef2f7;
-  --foreground: #011d46;
-  --card: #f5f9ff;
-  --muted: #e4eaf2;
-  --muted-foreground: #435470;
-  --border: #d8dee6;
-  --eq-charcoal: #1f3566;
-  --eq-orange: #56725f;
-  --eq-panel: #112042;
-  --eq-ink: #011d46;
-  --look-font-sans: "Red Hat Display Variable", ui-sans-serif, system-ui, sans-serif;
-  font-family: var(--look-font-sans);
-}

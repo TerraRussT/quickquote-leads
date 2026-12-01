@@ -1,0 +1,24 @@
+/* =====================================================================
+   EQUINOX THEME (Four Seasons' louvered roof brand)
+   Same token names; applied by wrapping a screen in .theme-equinox.
+   Charcoal and white like equinoxroof.com, one orange accent for the
+   main action and the current selection.
+   ===================================================================== */
+.theme-equinox {
+  --brand: #2f3134;
+  --brand-foreground: #ffffff;
+  --brand-accent: #e8731f;
+  --brand-accent-foreground: #ffffff;
+  --brand-soft: #fbeee4;
+  --primary: #e8731f;
+  --primary-foreground: #ffffff;
+  --ring: #e8731f;
+  --background: #f6f6f4;
+  --foreground: #1f2124;
+  --muted-foreground: #5d6168;
+  --border: #e2e2de;
+  --eq-charcoal: #2f3134;
+  --eq-orange: #e8731f;
+  --eq-panel: #1f2124;
+  --eq-ink: #1f2124;
+}

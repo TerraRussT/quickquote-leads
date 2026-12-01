@@ -303,7 +303,7 @@ export function EquinoxDesigner({ priceDisplay = "both", embedded = false }: { p
                         onSend={(c) => {
                           sendEqEnquiry(design, c)
                           setSent(c.name.split(" ")[0])
-                          if (embedded && window.parent !== window) window.parent.postMessage({ type: "equinox-designer-sent" }, "*")
+                          if (embedded && window.parent !== window) window.parent.postMessage({ type: BRAND.message }, "*")
                         }}
                       />
                     </>
@@ -628,7 +628,7 @@ function SentPanel({ name, design, onAgain }: { name: string; design: EqDesign; 
     if (!v) return
     const a = document.createElement("a")
     a.href = v.snapshot()
-    a.download = "my-equinox-design.jpg"
+    a.download = BRAND.download
     a.click()
   }
   return (

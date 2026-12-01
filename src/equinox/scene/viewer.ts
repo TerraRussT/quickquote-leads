@@ -4,7 +4,7 @@
  * A louvered roof on a patio, in front of a house, built in code to the buyer's
  * size so every bay, post and louver is where it would really be.
  *
- *   const v = new EquinoxViewer(canvas)
+ *   const v = new RoofViewer(canvas)
  *   v.setDesign(design)      rebuilds what changed (size, mount, extras); colours are instant
  *   v.setLouvers(0..1)       closed → fully open, live
  *   v.setTime(hours)         moves the sun (6 am to 10 pm); dusk turns the sky down
@@ -91,7 +91,7 @@ const PHOTO_CAMERAS: Record<string, { pos: [number, number, number]; fwd: [numbe
   above: { pos: [-0.215, 6.14, -12.5], fwd: [-0.0544, -0.307, 0.9502], vfov: 1.037 },
 }
 
-export class EquinoxViewer {
+export class RoofViewer {
   engine: Engine
   scene: Scene
   camera: ArcRotateCamera

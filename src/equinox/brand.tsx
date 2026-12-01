@@ -20,6 +20,12 @@ type Brand = {
   dealer: string
   /** where the enquiry came from, in the email to the dealer */
   source: string
+  /** the browser tab */
+  title: string
+  /** the name of a saved picture */
+  download: string
+  /** what an embedded designer tells the page around it when a design is sent */
+  message: string
   Logo: () => React.ReactElement
 }
 
@@ -41,35 +47,42 @@ export function QuickQuoteSymbol({ className, onDark = true }: { className?: str
   )
 }
 
-const BRANDS: Record<BrandId, Brand> = {
-  equinox: {
-    theme: "theme-equinox",
-    product: "Equinox louvered roof",
-    dealer: "Your local Equinox dealer",
-    source: "Equinox website",
-    Logo: () => (
-      <span className="leading-none">
-        <span className="block text-lg font-bold tracking-[0.18em]">EQUINOX</span>
-        <span className="block text-[9px] font-medium tracking-[0.2em] text-white/60">LOUVERED ROOFS</span>
-      </span>
-    ),
-  },
-  quickquote: {
-    theme: "theme-quickquote",
-    product: "Louvered roof",
-    dealer: "Your local dealer",
-    source: "QuickQuote Leads",
-    Logo: () => (
-      <span className="flex items-center gap-2" aria-label="QuickQuote Leads">
-        <QuickQuoteSymbol className="h-8 w-auto sm:h-9" />
-        <span className="text-[1.35rem] leading-none tracking-[-0.01em] whitespace-nowrap sm:text-[1.55rem]" aria-hidden>
-          <span className="font-extrabold text-[#8FA89A]">Quick</span>
-          <span className="font-medium text-white">Quote</span>
-          <span className="ml-1.5 font-medium text-[#8FA89A] max-[380px]:hidden">Leads</span>
-        </span>
-      </span>
-    ),
-  },
-}
+/** Picked when the site is built: Vite writes the brand in, and the other brand's object (its name,
+ *  wording and theme) is dropped from the code, so a QuickQuote site carries no Equinox text. */
+export const BRAND: Brand =
+  import.meta.env.VITE_BRAND === "quickquote"
+    ? {
+        theme: "theme-quickquote",
+        product: "Louvered roof",
+        dealer: "Your local dealer",
+        source: "QuickQuote Leads",
+        title: "Design your louvered roof · QuickQuote Leads",
+        download: "my-louvered-roof-design.jpg",
+        message: "quickquote-designer-sent",
+        Logo: () => (
+          <span className="flex items-center gap-2" aria-label="QuickQuote Leads">
+            <QuickQuoteSymbol className="h-8 w-auto sm:h-9" />
+            <span className="text-[1.35rem] leading-none tracking-[-0.01em] whitespace-nowrap sm:text-[1.55rem]" aria-hidden>
+              <span className="font-extrabold text-[#8FA89A]">Quick</span>
+              <span className="font-medium text-white">Quote</span>
+              <span className="ml-1.5 font-medium text-[#8FA89A] max-[380px]:hidden">Leads</span>
+            </span>
+          </span>
+        ),
+      }
+    : {
+        theme: "theme-equinox",
+        product: "Equinox louvered roof",
+        dealer: "Your local Equinox dealer",
+        source: "Equinox website",
+        title: "Equinox Design Visualizer",
+        download: "my-equinox-design.jpg",
+        message: "equinox-designer-sent",
+        Logo: () => (
+          <span className="leading-none">
+            <span className="block text-lg font-bold tracking-[0.18em]">EQUINOX</span>
+            <span className="block text-[9px] font-medium tracking-[0.2em] text-white/60">LOUVERED ROOFS</span>
+          </span>
+        ),
+      }
 
-export const BRAND = BRANDS[BRAND_ID]

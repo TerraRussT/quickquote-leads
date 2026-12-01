@@ -50,6 +50,10 @@ export default defineConfig({
     __HAS_DESIGN__: JSON.stringify(threeD),
   },
   resolve: {
-    alias: { "@": path.resolve(import.meta.dirname, "./src") },
+    alias: {
+      // the chosen brand's colours and type (src/themes); only that one is in the build
+      "@brand-theme": path.resolve(import.meta.dirname, `./src/themes/${quickquote ? "quickquote" : "equinox"}.css`),
+      "@": path.resolve(import.meta.dirname, "./src"),
+    },
   },
 })

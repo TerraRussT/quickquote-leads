@@ -24,7 +24,7 @@ export const EDITION: Edition = raw === "webwright" || raw === "pricer" || raw =
 /** price: the pricer is in this build; design: its 3D configurator feature is switched on */
 export const has = { webwright: __HAS_WEBWRIGHT__, price: __HAS_PRICE__, design: __HAS_DESIGN__ }
 
-export const PRODUCT = EDITION === "equinox" ? "Equinox Design Visualizer" : EDITION === "webwright" ? "WebWright" : has.design ? "Design & Price" : "Price"
+export const PRODUCT = EDITION === "equinox" ? "Design Visualizer" : EDITION === "webwright" ? "WebWright" : has.design ? "Design & Price" : "Price"
 
 /** Where a website enquiry opens as a quote: this site in the suite, the Design & Price site for WebWright. */
 export const PRICE_URL: string | null = has.price ? null : ((import.meta.env.VITE_PRICE_URL as string | undefined)?.replace(/\/$/, "") ?? null)
